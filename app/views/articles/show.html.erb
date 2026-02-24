@@ -1,0 +1,13 @@
+<div class="container mt-4">
+  <div class="bg-light p-5 rounded border">
+    <div class="d-flex justify-content-between align-items-start">
+      <h1><%= @article.title %></h1>
+      <%= link_to edit_article_path(@article) do %>
+        <i class="fa-solid fa-pen-to-square"></i> Edit
+      <% end %>
+    </div>
+    <hr>
+    <p class="mt-4"><%= @article.content %></p>
+  </div>
+  <%= link_to "Back to list", articles_path, class: "d-block mt-3 text-muted" %>
+</div>
